@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Assignment 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>JavaScript Assignment 1</h1>
+  </header>
+
+  <div class="wrapper">
+    <div class="sections">
+
+      <div class="panel">
+        <div class="title">
+          <h2>➕ Matrix Sum Calculator</h2>
+        </div>
+
+        <label>Number of Rows</label>
+        <input type="number" id="rowsCount">
+
+        <label>Number of Columns</label>
+        <input type="number" id="colsCount">
+
+        <button onclick="generateMatrixInputs()">Generate Matrix Inputs</button>
+
+        <div id="matrixInputs"></div>
+
+        <button onclick="sumMatrices()">Calculate Sum</button>
+        <div class="output" id="matrixResult"></div>
+      </div>
+
+      <div class="panel">
+        <div class="title">
+          <h2>🔺 Pyramid Generator</h2>
+        </div>
+
+        <label>Enter Number of Rows</label>
+        <input type="number" id="rows">
+
+        <button onclick="generatePyramid()">Generate</button>
+        <div class="output pyramid-output" id="pyramidResult"></div>
+      </div>
+
+      <div class="panel">
+        <div class="title">
+          <h2>🛠 Tools</h2>
+        </div>
+
+        <label>Select Tool</label>
+        <select id="toolSelect">
+          <option value="reverseNumber">Reverse Number</option>
+          <option value="reverseString">Reverse String</option>
+          <option value="armstrong">Armstrong Number</option>
+          <option value="palindrome">Palindrome Checker</option>
+        </select>
+
+        <label>Enter Input</label>
+        <input type="text" id="toolInput">
+
+        <button onclick="processTool()">Run</button>
+        <div class="output" id="toolResult"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    Built with HTML, CSS & JavaScript
+    <br>
+    Done by Monica Raghini Chelle
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
